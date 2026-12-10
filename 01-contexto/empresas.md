@@ -49,9 +49,9 @@ Tipos de empresa que puedes usar: venta y distribución · soporte y mantenimien
 
 | Empresa | Actividad principal | Producto o servicio que ofrece | Tipo de empresa | Característica organizativa (con un dato del caso) |
 |---|---|---|---|---|
-| A · TecnoTienda | Venta de equipos y material informático a particulares, con taller de reparación | Ordenadores, portátiles, impresoras, componentes, periféricos, routers y cables; reparación y mantenimiento básico | Venta y distribución | Microempresa con estructura sencilla: tiene 5 personas y una propietaria que dirige, fija precios y elige proveedores |
-| B · RedesMancha | Instalación y administración de redes y servidores para empresas, colegios y ayuntamientos | Redes cableadas y wifi, configuración de servidores, administración de sistemas y contratos mensuales de mantenimiento con soporte remoto o presencial | Redes y sistemas | Pequeña empresa con áreas diferenciadas: tiene 12 personas, con 7 técnicos de instalación y 2 de soporte, y dos socios que dirigen |
-| C · Aplicaciones Centro | Desarrollo de aplicaciones de gestión a medida | Aplicaciones personalizadas para cada cliente, más mantenimiento, corrección de errores y soporte a usuarios por una cuota | Desarrollo de software | Pequeña empresa organizada por proyectos: tiene 20 personas, con 3 jefes de proyecto que coordinan a 12 programadores |
+| A · TecnoTienda | Venta de equipos y material informático a particulares, con taller de reparación | Sobre todo productos: ordenadores, portátiles, impresoras, componentes, periféricos, routers y cables. Como servicio: reparación y mantenimiento básico | Venta y distribución | Microempresa con estructura sencilla: tiene 5 personas y una propietaria que dirige, fija precios y elige proveedores |
+| B · RedesMancha | Instalación y administración de redes y servidores para empresas, colegios y ayuntamientos | Servicios: redes cableadas y wifi, configuración de servidores, administración de sistemas y contratos mensuales de mantenimiento con soporte remoto o presencial | Redes y sistemas | Pequeña empresa con áreas diferenciadas: tiene 12 personas, con 7 técnicos de instalación y 2 de soporte, y dos socios que dirigen |
+| C · Aplicaciones Centro | Desarrollo de aplicaciones de gestión a medida | Servicios: aplicaciones a medida para cada cliente, más mantenimiento, corrección de errores y soporte a usuarios por una cuota | Desarrollo de software | Pequeña empresa organizada por proyectos: tiene 20 personas, con 3 jefes de proyecto que coordinan a 12 programadores |
 
 ## Parte B · Organización y funciones
 
@@ -87,4 +87,69 @@ Respuesta: A Aplicaciones Centro (C), porque desarrolla aplicaciones de gestión
 **Empresa elegida:** B · RedesMancha
 
 ```text
+Socios (2): dirigen la empresa. Uno visita a los clientes y prepara los presupuestos; el otro es el jefe técnico y planifica los trabajos
+  - Técnicos de instalación (7): instalan redes y servidores y se desplazan a los clientes
+  - Técnicos de soporte (2): atienden las incidencias por teléfono y en remoto
+  - Administración (1): facturas, contratos y pagos
+```
 
+---
+
+# Primera evaluación · Partes D y E
+
+> Pega este bloque **al final** de tu `empresas.md`. Sustituye cada `…` por tu respuesta.
+
+## Parte D · Organización de una empresa
+
+Elige una empresa: TecnoTienda, RedesMancha o Aplicaciones Centro. Usa solo la descripción de «Los casos», al principio de este archivo.
+
+**Empresa elegida:** Aplicaciones Centro
+
+Escribe todas sus áreas. Añade las filas que necesites y no inventes departamentos que no aparecen en el caso. Si hiciste el organigrama opcional, puedes aprovecharlo.
+
+| Área o departamento | Personal responsable (quién y cuántas personas) | Funciones principales |
+|---|---|---|
+| Dirección | Una directora (1 persona) | Dirigir la empresa |
+| Comercial | Un comercial (1 persona) | Buscar clientes nuevos y preparar presupuestos con los jefes de proyecto |
+| Jefatura de proyecto | Tres jefes de proyecto (3 personas) | Reunirse con cada cliente, decidir qué debe hacer la aplicación y coordinar el trabajo |
+| Desarrollo | Doce programadores (12 personas) | Desarrollar las aplicaciones y corregir los errores |
+| Soporte | Dos personas de soporte (2 personas) | Atender las dudas de los usuarios y registrar los errores |
+| Administración | Una administrativa (1 persona) | Llevar las facturas y los pagos |
+
+**D1. ¿Quién dirige o coordina el trabajo de la empresa?**
+
+Respuesta: La empresa la dirige una directora. El trabajo de cada aplicación lo coordinan los tres jefes de proyecto, que hablan con el cliente y reparten las tareas.
+
+**D2. Pon un ejemplo de cómo colaboran dos áreas para atender a un cliente. Di qué hace cada una.**
+
+Respuesta: Una clínica quiere una aplicación para sus citas. El comercial prepara el presupuesto junto con un jefe de proyecto. Cuando el cliente lo acepta, el jefe de proyecto decide qué debe hacer la aplicación y los programadores la desarrollan. Después de entregarla, el soporte atiende las dudas de los usuarios y registra los errores, y los programadores los corrigen.
+
+## Parte E · Necesidades más demandadas
+
+Cinco empresas de la zona dicen qué necesitan. Los datos son ficticios.
+
+| Empresa | Necesidades informáticas |
+|---|---|
+| Comercio | Red wifi y copias de seguridad |
+| Clínica | Seguridad informática y copias de seguridad |
+| Academia | Red wifi y mantenimiento |
+| Asesoría | Acceso remoto y copias de seguridad |
+| Taller | Red wifi y mantenimiento |
+
+**E1. ¿En cuántas empresas aparece cada necesidad?**
+
+| Necesidad informática | Número de empresas |
+|---|---|
+| Red wifi | 3 |
+| Copias de seguridad | 3 |
+| Seguridad informática | 1 |
+| Mantenimiento | 2 |
+| Acceso remoto | 1 |
+
+**E2. ¿Cuáles son las dos necesidades más demandadas en este grupo de empresas?**
+
+Respuesta: La red wifi y las copias de seguridad.
+
+**E3. Justifica tu respuesta con los números de E1.**
+
+Respuesta: La red wifi está en 3 de las 5 empresas (comercio, academia y taller) y las copias de seguridad también están en 3 de las 5 (comercio, clínica y asesoría). El mantenimiento está en 2 empresas. La seguridad informática y el acceso remoto están solo en 1. Los datos son ficticios, así que este resultado solo vale para estas cinco empresas y no para todo el sector.

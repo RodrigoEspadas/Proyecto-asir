@@ -41,3 +41,15 @@ Empresa ficticia: una tienda pequeña con 4 trabajadores que trabaja con varios 
 | S06 | 17/11 | Sin cambios publicados | - |
 | S07 | 24/11 | Subí el trabajo de clasificar empresas y lo dejé como empresas.md | [Clasificamos empresas informáticas](01-contexto/empresas.md) |
 | Entrega 04–10/12 | 10/12 | Corregí el README, cambié el nombre de necesidades.md y completé las partes D y E de empresas.md | [README](README.md), [Análisis de necesidades](necesidades.md), [Clasificamos empresas informáticas](01-contexto/empresas.md) |
+
+## Convenciones
+
+- **Dónde va cada documento:** los documentos del proyecto van en carpetas numeradas, como `01-contexto`. El README va siempre en la raíz.
+- **Nombres de archivo:** en minúsculas, sin espacios y con guiones si hace falta.
+- **Commits:** en español, empiezan con un verbo y dicen qué se ha hecho. Por ejemplo: «Añade el índice de documentación al README».
+- **Nombres de personas:** el repositorio es público, así que solo se usan alias o iniciales.
+
+## Próximas actividades
+
+- Enlazar en el índice cada documento nuevo que se añada en las próximas sesiones.
+- Revisar que no quede ningún nombre completo en los documentos antiguos.

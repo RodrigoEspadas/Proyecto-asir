@@ -28,3 +28,16 @@ Empresa ficticia: una tienda pequeña con 4 trabajadores que trabaja con varios 
 - La impresora solo funciona desde uno de los ordenadores.
 - Los documentos importantes están guardados en un único equipo. Si se avería ese ordenador, podrían perder información.
 - No existe inventario de equipos.
+
+## Registro de trabajo
+
+| Sesión | Fecha | Qué hice | Documento |
+|---|---|---|---|
+| S01 | 13/10 | Sin cambios publicados | - |
+| S02 | 20/10 | Creé el repositorio y escribí el README | [README](README.md) |
+| S03 | 27/10 | Escribí el análisis de necesidades: problemas, necesidades y soluciones | [Análisis de necesidades](necesidades.md) |
+| S04 | 03/11 | Sin cambios publicados | - |
+| S05 | 10/11 | Sin cambios publicados | - |
+| S06 | 17/11 | Sin cambios publicados | - |
+| S07 | 24/11 | Subí el trabajo de clasificar empresas y lo dejé como empresas.md | [Clasificamos empresas informáticas](01-contexto/empresas.md) |
+| Entrega 04–10/12 | 10/12 | Corregí el README, cambié el nombre de necesidades.md y completé las partes D y E de empresas.md | [README](README.md), [Análisis de necesidades](necesidades.md), [Clasificamos empresas informáticas](01-contexto/empresas.md) |

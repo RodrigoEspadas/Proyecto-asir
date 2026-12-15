@@ -10,6 +10,13 @@ Este repositorio sirve para documentar el proyecto. Aquí se describe la empresa
 
 REG · 1.º ASIR (Administración de Sistemas Informáticos en Red) · IES Gregorio Prieto.
 
+## Documentación
+
+| Documento | Contenido |
+|---|---|
+| [Análisis de necesidades](necesidades.md) | Problemas de la empresa, necesidades y posibles soluciones |
+| [Clasificamos empresas informáticas](01-contexto/empresas.md) | Casos de tres empresas, su organización y las necesidades más demandadas |
+
 ## Caso del proyecto
 
 ### Descripción de la empresa
